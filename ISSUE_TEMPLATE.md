@@ -1,4 +1,4 @@
-## Request for position on an emerging web specification
+gh pr checkout 66## Request for position on an emerging web specification
 
 **(Please delete inapplicable rows.)**
 
